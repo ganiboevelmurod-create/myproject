@@ -1,0 +1,6 @@
+/.idea
+/Pipfile
+/Pipfile.lock
+/__pycache__
+/molar.db
+/venv
